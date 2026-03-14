@@ -20,6 +20,7 @@ public class Guessing {
                 System.out.println("Too low!");
                 guesses++;
             } else {
+                guesses++;
                 System.out.println("Correct! It took you " + guesses + " guesses.");
             }
         }
